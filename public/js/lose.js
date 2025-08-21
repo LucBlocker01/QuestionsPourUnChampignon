@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", function() {
     if (!localStorage.getItem("currentQuestion")) {
-        location.replace("index.html");
+        location.replace("/");
     }
 })
 

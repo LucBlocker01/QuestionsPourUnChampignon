@@ -3,7 +3,7 @@ document.getElementById("start").addEventListener("click", function() {
 });
 
 document.getElementById("instructions").addEventListener("click", function() {
-    location.replace("instructions.html");
+    location.replace("instructions.php");
 });
 
 if (!localStorage.getItem("difficulty")) {

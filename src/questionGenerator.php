@@ -4,7 +4,7 @@ header("Access-Control-Allow-Methods: GET, OPTIONS");
 header("Access-Control-Allow-Headers: Content-Type, Authorization");
 header("Content-Type: application/json; charset=UTF-8");
 
-require "classes/Question.php";
+require __DIR__ . "/classes/Question.php";
 
 function generateQuestions($difficulty) {
     switch ($difficulty) {
