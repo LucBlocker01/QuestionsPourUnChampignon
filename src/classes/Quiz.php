@@ -1,6 +1,6 @@
 <?php
 
-require "questionGenerator.php";
+require __DIR__ . "/../questionGenerator.php";
 
 class Quiz implements JsonSerializable {
     private int $lives;
