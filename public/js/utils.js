@@ -15,7 +15,7 @@ async function quizFetcher() {
             break;
     }
     localStorage.setItem("totalLives", lives)
-    response = await fetch("http://localhost:8000/src/quizCreator.php", {
+    response = await fetch("/quizCreator.php", {
         method: "POST",
         headers: {
             "Content-Type": "application/x-www-form-urlencoded"

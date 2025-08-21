@@ -10,7 +10,7 @@ Ce projet est un quiz. Le but : répondre à toutes les questions. Plus de déta
 
 2. Ouvrir le répertoire principal du projet (le dossier dans laquelle se trouve ce fichier readme) et ouvrir la boîte de commande Powershell en faisant clic droit + shift et sélectionner "Ouvrir la fenêtre Powershell ici".
 
-3. Taper la commande suivante : `php -S localhost:8000`
+3. Taper la commande suivante : `php -S localhost:8000 -t public`
 
 4. Ouvrir un navigateur web et taper dans la boîte URL : [localhost:8000/public/index.html](http://localhost:8000/public/index.html)
 
