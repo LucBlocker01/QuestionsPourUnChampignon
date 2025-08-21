@@ -12,6 +12,6 @@ Ce projet est un quiz. Le but : répondre à toutes les questions. Plus de déta
 
 3. Taper la commande suivante : `php -S localhost:8000 -t public`
 
-4. Ouvrir un navigateur web et taper dans la boîte URL : [localhost:8000/public/index.html](http://localhost:8000/public/index.html)
+4. Ouvrir un navigateur web et taper dans la boîte URL : [localhost:8000](http://localhost:8000)
 
 5. Suivez les instructions en cliquant sur "Instructions" dans le menu principal
